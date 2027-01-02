@@ -33,3 +33,19 @@ This archive yields 1,184 possible windows before additional selection. The stud
 ## Data sources
 
 Fire boundaries come from the [FEDS CONUS Archive v1](https://zenodo.org/records/22921773). Consult each NetCDF variable's metadata for source and processing details. The PNW archive includes the original event and daily file indexes.
+## License and data attribution
+
+The MIT License in [LICENSE](LICENSE) applies only to `build_samples.py`.
+The dataset and its source materials are subject to their respective terms.
+
+Fire perimeters were obtained from Becker et al. (2026), [Fire Events Data
+Suite CONUS Archive (2012–2025), version 1](https://doi.org/10.5281/zenodo.22921773),
+licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+We rasterized the perimeters on 375 m grids and combined them over time
+to produce daily cumulative fire footprints.
+
+For Oregon and Washington, the 10 m wind components were derived from
+Copernicus ECMWF ERA5 data accessed through [Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api)
+under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+We converted hourly wind speed and direction to eastward and northward
+components, calculated daily means, and mapped them to the event grids.
